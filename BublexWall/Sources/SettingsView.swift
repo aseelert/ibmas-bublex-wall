@@ -638,6 +638,16 @@ private struct GeneralTab: View {
     @State private var importPassphrase = ""
     @State private var message: (ok: Bool, text: String)?
 
+    private func aboutLink(_ title: String, _ url: String) -> some View {
+        Group {
+            if let destination = URL(string: url) {
+                Link(title, destination: destination)
+                    .font(.system(size: 11.5, weight: .semibold))
+                    .foregroundStyle(BX.acc)
+            }
+        }
+    }
+
     var body: some View {
         ScrollView {
             VStack(spacing: 10) {
@@ -687,16 +697,29 @@ private struct GeneralTab: View {
                 }
 
                 SettingsCard(title: "About") {
-                    HStack(spacing: 12) {
+                    HStack(alignment: .top, spacing: 12) {
                         BublexWallMark(size: 44)
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text("Bublex Wall \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "")")
+                        VStack(alignment: .leading, spacing: 3) {
+                            Text("Bublex Wall")
                                 .font(BX.display(14))
                                 .foregroundStyle(BX.ink)
-                            Text("Signs in to firewall web portals and keeps the sign-ins alive. It is not a VPN: it changes no routes and carries no traffic.")
+                            Text("Version \(AppInfo.version) (build \(AppInfo.build))")
+                                .font(.system(size: 11.5, weight: .medium))
+                                .foregroundStyle(BX.ink2)
+                            Text("By Alexander Seelert")
                                 .font(.system(size: 11.5))
                                 .foregroundStyle(BX.ink2)
+                            Text("Signs in to firewall web portals and keeps the sign-ins alive. It is not a VPN: it changes no routes and carries no traffic.")
+                                .font(.system(size: 11.5))
+                                .foregroundStyle(BX.mute)
                                 .fixedSize(horizontal: false, vertical: true)
+                                .padding(.top, 2)
+                            HStack(spacing: 14) {
+                                aboutLink("Release notes", AppInfo.releaseURL)
+                                aboutLink("All releases", AppInfo.releasesURL)
+                                aboutLink("Source code", AppInfo.repoURL)
+                            }
+                            .padding(.top, 4)
                         }
                         Spacer(minLength: 0)
                     }

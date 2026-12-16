@@ -4,7 +4,7 @@ A macOS menu bar app that signs in to firewall web portals for you and keeps
 those sign-ins alive. Add one wall or several; each is signed in and checked on
 its own, in parallel.
 
-**Author:** Alexander Seelert · **Version:** 3.0 · **Platform:** Apple Silicon
+**Author:** Alexander Seelert · **Version:** 3.0.1 · **Platform:** Apple Silicon
 Macs (arm64 only), macOS 14.0 or later
 
 Full documentation: [docs/index.md](docs/index.md) (MkDocs source, see
@@ -51,7 +51,7 @@ Details: [docs/features.md](docs/features.md) and
 
 ## Installing
 
-Download `Bublex Wall 3.0.dmg` from the [latest release](https://github.com/aseelert/ibmas-bublex-wall/releases/latest), open it and drag the app
+Download `Bublex Wall 3.0.1.dmg` from the [latest release](https://github.com/aseelert/ibmas-bublex-wall/releases/latest), open it and drag the app
 onto **Applications**.
 
 The app is signed locally, not with an Apple Developer ID, so the first launch

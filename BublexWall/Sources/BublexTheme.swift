@@ -178,7 +178,7 @@ enum MarkArtwork {
 enum MenuBarGlyph {
     /// The Bublex Wall logo at menu bar size: the bricked bubble, the small bubble, the
     /// highlight and the spark, nothing added. The small bubble carries the state:
-    /// brand indigo while every wall is open (the logo exactly as drawn), amber while
+    /// green while every wall is open, amber while
     /// signing in or partly open, red when closed, grey when idle. `frame` bobs it
     /// while a sign-in runs.
     ///
@@ -188,7 +188,7 @@ enum MenuBarGlyph {
     static func image(summary: WallSummary, frame: Int, darkBar: Bool, size: CGFloat = 18) -> NSImage {
         let stateColor: NSColor
         switch summary {
-        case .allUp: stateColor = NSColor(hex: darkBar ? 0x9C96FF : 0x4F46E5)
+        case .allUp: stateColor = NSColor(hex: darkBar ? 0x4FD68F : 0x22A565)
         case .working, .partial: stateColor = NSColor(hex: 0xF2B13A)
         case .down, .attention: stateColor = NSColor(hex: 0xE5484D)
         case .empty: stateColor = NSColor(hex: 0x9A99AE)

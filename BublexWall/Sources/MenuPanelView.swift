@@ -194,8 +194,11 @@ private struct WallCard: View {
                 Text(profile.address)
                     .font(.system(size: 11))
                     .foregroundStyle(BX.mute)
-                    .lineLimit(1)
+                    // A long host name wraps instead of losing its middle.
+                    .lineLimit(2)
                     .truncationMode(.middle)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .help(profile.address)
                 statusLine
                     .padding(.top, 1)
             }

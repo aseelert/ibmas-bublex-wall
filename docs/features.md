@@ -10,7 +10,7 @@ together.
 
 | Small bubble | Meaning |
 |---|---|
-| Indigo | Every enabled wall is open (the logo as drawn) |
+| Green | Every enabled wall is open |
 | Amber, bobbing | A sign-in is running |
 | Amber | Some walls are open, some are not |
 | Red | No wall is open, or a wall needs its password |

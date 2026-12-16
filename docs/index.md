@@ -4,7 +4,7 @@ A macOS menu bar app that signs in to firewall web portals for you and keeps
 those sign-ins alive. One wall or several, each signed in and checked on its
 own.
 
-**Author:** Alexander Seelert · **Version:** 3.0 · **Platform:** Apple Silicon Macs, macOS 14.0 or later
+**Author:** Alexander Seelert · **Version:** 3.0.1 · **Platform:** Apple Silicon Macs, macOS 14.0 or later
 
 !!! note "What it is not"
     Not an official IBM or Palo Alto Networks product, and not a VPN. It changes
@@ -27,7 +27,7 @@ let you in, and signs in again whenever the sign-in may have gone stale.
 
 ## At a glance
 
-| | |
+| Topic | What it does |
 |---|---|
 | **Walls** | Any number, in parallel, each with its own address, account and switch |
 | **State** | Taken from the portal's answer, not from the HTTP status |

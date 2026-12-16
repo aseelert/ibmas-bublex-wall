@@ -7,7 +7,7 @@
 
 ## Install from the DMG
 
-1. Download `Bublex Wall 3.0.dmg` from the [latest release](https://github.com/aseelert/ibmas-bublex-wall/releases/latest).
+1. Download `Bublex Wall 3.0.1.dmg` from the [latest release](https://github.com/aseelert/ibmas-bublex-wall/releases/latest).
 2. Open it and drag **Bublex Wall** onto the **Applications** shortcut.
 3. Start it from Applications or Spotlight.
 

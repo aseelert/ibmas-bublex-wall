@@ -203,3 +203,12 @@ enum RelativeTime {
         return minutes == 0 ? "\(hours) h" : "\(hours) h \(minutes) min"
     }
 }
+
+/// What the About card shows: the running version and where its release notes live.
+enum AppInfo {
+    static let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "?"
+    static let build = Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "?"
+    static let repoURL = "https://github.com/aseelert/ibmas-bublex-wall"
+    static let releasesURL = repoURL + "/releases"
+    static var releaseURL: String { releasesURL + "/tag/v" + version }
+}

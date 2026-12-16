@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.0.1
+
+- The menu bar bubble is green while every wall is open (it was indigo, which
+  read as "not connected" next to the amber and red states).
+- A long host name wraps onto a second line in the panel instead of losing its
+  middle.
+- Settings > General > About shows the version and build, the author, and
+  links to the release notes, all releases and the source.
+
 ## 3.0
 
 Renamed to **Bublex Wall** (was IBMAS Firefighter Wall). New bundle identifier
