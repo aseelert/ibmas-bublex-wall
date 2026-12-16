@@ -1,35 +1,69 @@
 site_name: Bublex Wall
 site_description: A macOS menu bar app that signs in to firewall web portals and keeps the sign-ins alive.
 site_author: Alexander Seelert
+site_url: https://aseelert.github.io/ibmas-bublex-wall/
 repo_url: https://github.com/aseelert/ibmas-bublex-wall
 repo_name: aseelert/ibmas-bublex-wall
 edit_uri: ""
 
 theme:
   name: material
+  custom_dir: overrides
+  language: en
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
+  features:
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: deep purple
-      toggle:
-        icon: material/weather-night
-        name: Switch to dark mode
+      primary: custom
+      accent: custom
+      toggle: {icon: material/weather-night, name: Dark mode}
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: deep purple
-      toggle:
-        icon: material/weather-sunny
-        name: Switch to light mode
-  icon:
-    logo: material/wall
-  features:
-    - navigation.instant
-    - navigation.tracking
-    - navigation.top
-    - content.code.copy
-    - toc.integrate
+      primary: custom
+      accent: custom
+      toggle: {icon: material/weather-sunny, name: Light mode}
+  font: {text: Inter, code: JetBrains Mono}
+  icon: {repo: fontawesome/brands/github}
+
+extra:
+  brand: Bublex Wall
+  product: bublexwall
+  version: "3.0.1"
+  generator: false
+  products:
+    - name: Bublex Wall
+      sub: firewall sign-ins
+      id: bublexwall
+      url: https://aseelert.github.io/ibmas-bublex-wall/
+    - spacer: true
+    - name: Streaming via OpenShift
+      sub: Confluent for Kubernetes
+      id: openshift
+      url: https://aseelert.github.io/ibmas-confluent-openshift/
+    - name: Streaming Local
+      sub: Confluent all-in-one
+      id: docker
+      url: https://aseelert.github.io/ibmas-confluent-docker-all-in-one/
+    - name: Insurance Bublex
+      sub: data generator
+      id: datagen
+      url: https://aseelert.github.io/ibmas-datagen-insurance/
+  header_links:
+    - name: GitHub
+      url: https://github.com/aseelert/ibmas-bublex-wall
+      icon: github
+    - name: Releases
+      url: https://github.com/aseelert/ibmas-bublex-wall/releases
 
 nav:
   - Home: index.md
@@ -40,10 +74,18 @@ nav:
   - Building from source: building.md
   - Changelog: changelog.md
 
+extra_css:
+  - stylesheets/extra.css
+
 markdown_extensions:
   - admonition
-  - pymdownx.details
-  - pymdownx.superfences
+  - attr_list
+  - md_in_html
   - tables
-  - toc:
-      permalink: true
+  - toc: {permalink: true, title: "On this page:"}
+  - pymdownx.details
+  - pymdownx.highlight: {anchor_linenums: true}
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed: {alternate_style: true}
+  - pymdownx.superfences
+

@@ -210,6 +210,6 @@ Reduce Motion.
 
 ## Docs
 
-MkDocs Material in `docs/`, config in `mkdocs.yml`; preview with `mkdocs serve`.
+MkDocs Material in `docs/`, config in `mkdocs.yml`, theme from the shared kit in `ibmas-datagen-insurance` (`scripts/apply-docs-theme.py <repo> <version> bublexwall`), published by `.github/workflows/docs.yml` to GitHub Pages; preview with `mkdocs serve`.
 Screenshots come from `--render-screenshots`. Keep README and `docs/` in sync
 when features change.
