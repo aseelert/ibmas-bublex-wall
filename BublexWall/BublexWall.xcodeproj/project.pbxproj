@@ -1,0 +1,638 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B001B0669FECB3F79B3A8FBB /* BublexWallApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0365044F9D9CDC19EEB1DE1 /* BublexWallApp.swift */; };
+		B0CFA094785433515B43C95D /* WallModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B069DF9F5293B9ADBA4F1E4D /* WallModels.swift */; };
+		B0616D307F29B8EFD3D8F9A2 /* PortalClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0AF1160C7AEC0516F2A2F10 /* PortalClient.swift */; };
+		B08B1E6741066233FC44E10B /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B04CCE89BE6B04838D078905 /* ProfileStore.swift */; };
+		B0DF746191A17391FA1E1382 /* WallManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B06E8632E178D749326F3674 /* WallManager.swift */; };
+		B05BA02701F8F18BEDCBBDE4 /* BublexTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B005009175445472EED4BDEF /* BublexTheme.swift */; };
+		B0C227824404518EE6E3B5F8 /* MenuPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B076CECF9ADDE2D0E4A7A5AF /* MenuPanelView.swift */; };
+		B0DDE7E266BE295488EDEBA0 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A2FA5F4F5D336DC8ECDF4B /* SettingsView.swift */; };
+		B0FFF57EDAFCFF0FD88C5EE1 /* ScreenshotRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0DCCF2D6603E4192BA9A43B /* ScreenshotRenderer.swift */; };
+		B024BF8E6DB90B8FE1AE734F /* BublexWallApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0365044F9D9CDC19EEB1DE1 /* BublexWallApp.swift */; };
+		B0DB0E3AAA4666DDC1501B70 /* WallModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B069DF9F5293B9ADBA4F1E4D /* WallModels.swift */; };
+		B0A82A0DC5B4961051B9E67C /* PortalClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0AF1160C7AEC0516F2A2F10 /* PortalClient.swift */; };
+		B0D660257259D5346DCD2BCF /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B04CCE89BE6B04838D078905 /* ProfileStore.swift */; };
+		B0F87C8BB81F1B7CD1764E7F /* WallManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B06E8632E178D749326F3674 /* WallManager.swift */; };
+		B0E15C6FAF5CCF57C322B90B /* BublexTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B005009175445472EED4BDEF /* BublexTheme.swift */; };
+		B0492DAA0B74246A881B6304 /* MenuPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B076CECF9ADDE2D0E4A7A5AF /* MenuPanelView.swift */; };
+		B08AC95487FC2BC2917809C4 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A2FA5F4F5D336DC8ECDF4B /* SettingsView.swift */; };
+		B0411EA8C0680FFB6E2499E7 /* ScreenshotRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0DCCF2D6603E4192BA9A43B /* ScreenshotRenderer.swift */; };
+		B01B960B9E609718468DC2D9 /* BublexWallApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0365044F9D9CDC19EEB1DE1 /* BublexWallApp.swift */; };
+		B06F5FCBF8CE58806E78DDA3 /* WallModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B069DF9F5293B9ADBA4F1E4D /* WallModels.swift */; };
+		B045325A4E4FDD333DF7B685 /* PortalClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0AF1160C7AEC0516F2A2F10 /* PortalClient.swift */; };
+		B07F4518DB9302093F552FF0 /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B04CCE89BE6B04838D078905 /* ProfileStore.swift */; };
+		B0FFA64E2ED39570BA0E65C8 /* WallManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B06E8632E178D749326F3674 /* WallManager.swift */; };
+		B09564CC4F47D13FF1514003 /* BublexTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B005009175445472EED4BDEF /* BublexTheme.swift */; };
+		B0D16CE63549B5700D37ED29 /* MenuPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B076CECF9ADDE2D0E4A7A5AF /* MenuPanelView.swift */; };
+		B05409E9E367A735017A8DAD /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A2FA5F4F5D336DC8ECDF4B /* SettingsView.swift */; };
+		B0C9C61782BC4FA4F145BD0F /* ScreenshotRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0DCCF2D6603E4192BA9A43B /* ScreenshotRenderer.swift */; };
+		8488B6E54E095FFE0F9CE446 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A60FD0967AA43624B886068C /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		344D1EA32D9E8F1C008B7128 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 344D1E8A2D9E8F19008B7128 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 344D1E912D9E8F19008B7128;
+			remoteInfo = BublexWall;
+		};
+		344D1EAD2D9E8F1C008B7128 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 344D1E8A2D9E8F19008B7128 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 344D1E912D9E8F19008B7128;
+			remoteInfo = BublexWall;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		344D1E922D9E8F19008B7128 /* Bublex Wall.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Bublex Wall.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		344D1EA22D9E8F1C008B7128 /* BublexWallTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BublexWallTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		344D1EAC2D9E8F1C008B7128 /* BublexWallUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BublexWallUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A60FD0967AA43624B886068C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Resources/Assets.xcassets; sourceTree = "<group>"; };
+		B0365044F9D9CDC19EEB1DE1 /* BublexWallApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BublexWallApp.swift; sourceTree = "<group>"; };
+		B069DF9F5293B9ADBA4F1E4D /* WallModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallModels.swift; sourceTree = "<group>"; };
+		B0AF1160C7AEC0516F2A2F10 /* PortalClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalClient.swift; sourceTree = "<group>"; };
+		B04CCE89BE6B04838D078905 /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
+		B06E8632E178D749326F3674 /* WallManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallManager.swift; sourceTree = "<group>"; };
+		B005009175445472EED4BDEF /* BublexTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BublexTheme.swift; sourceTree = "<group>"; };
+		B076CECF9ADDE2D0E4A7A5AF /* MenuPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuPanelView.swift; sourceTree = "<group>"; };
+		B0A2FA5F4F5D336DC8ECDF4B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B0DCCF2D6603E4192BA9A43B /* ScreenshotRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotRenderer.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		344D1E8F2D9E8F19008B7128 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		344D1E9F2D9E8F1C008B7128 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		344D1EA92D9E8F1C008B7128 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		344D1E892D9E8F19008B7128 = {
+			isa = PBXGroup;
+			children = (
+				B0265994BF137919F08007EF /* Sources */,
+				A60FD0967AA43624B886068C /* Assets.xcassets */,
+				344D1E932D9E8F19008B7128 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		344D1E932D9E8F19008B7128 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				344D1E922D9E8F19008B7128 /* Bublex Wall.app */,
+				344D1EA22D9E8F1C008B7128 /* BublexWallTests.xctest */,
+				344D1EAC2D9E8F1C008B7128 /* BublexWallUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B0265994BF137919F08007EF /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				B0365044F9D9CDC19EEB1DE1 /* BublexWallApp.swift */,
+				B069DF9F5293B9ADBA4F1E4D /* WallModels.swift */,
+				B0AF1160C7AEC0516F2A2F10 /* PortalClient.swift */,
+				B04CCE89BE6B04838D078905 /* ProfileStore.swift */,
+				B06E8632E178D749326F3674 /* WallManager.swift */,
+				B005009175445472EED4BDEF /* BublexTheme.swift */,
+				B076CECF9ADDE2D0E4A7A5AF /* MenuPanelView.swift */,
+				B0A2FA5F4F5D336DC8ECDF4B /* SettingsView.swift */,
+				B0DCCF2D6603E4192BA9A43B /* ScreenshotRenderer.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		344D1E912D9E8F19008B7128 /* BublexWall */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 344D1EB62D9E8F1C008B7128 /* Build configuration list for PBXNativeTarget "BublexWall" */;
+			buildPhases = (
+				344D1E8E2D9E8F19008B7128 /* Sources */,
+				344D1E8F2D9E8F19008B7128 /* Frameworks */,
+				344D1E902D9E8F19008B7128 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BublexWall;
+			packageProductDependencies = (
+			);
+			productName = BublexWall;
+			productReference = 344D1E922D9E8F19008B7128 /* Bublex Wall.app */;
+			productType = "com.apple.product-type.application";
+		};
+		344D1EA12D9E8F1C008B7128 /* BublexWallTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 344D1EB92D9E8F1C008B7128 /* Build configuration list for PBXNativeTarget "BublexWallTests" */;
+			buildPhases = (
+				344D1E9E2D9E8F1C008B7128 /* Sources */,
+				344D1E9F2D9E8F1C008B7128 /* Frameworks */,
+				344D1EA02D9E8F1C008B7128 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				344D1EA42D9E8F1C008B7128 /* PBXTargetDependency */,
+			);
+			name = BublexWallTests;
+			packageProductDependencies = (
+			);
+			productName = BublexWallTests;
+			productReference = 344D1EA22D9E8F1C008B7128 /* BublexWallTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		344D1EAB2D9E8F1C008B7128 /* BublexWallUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 344D1EBC2D9E8F1C008B7128 /* Build configuration list for PBXNativeTarget "BublexWallUITests" */;
+			buildPhases = (
+				344D1EA82D9E8F1C008B7128 /* Sources */,
+				344D1EA92D9E8F1C008B7128 /* Frameworks */,
+				344D1EAA2D9E8F1C008B7128 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				344D1EAE2D9E8F1C008B7128 /* PBXTargetDependency */,
+			);
+			name = BublexWallUITests;
+			packageProductDependencies = (
+			);
+			productName = BublexWallUITests;
+			productReference = 344D1EAC2D9E8F1C008B7128 /* BublexWallUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		344D1E8A2D9E8F19008B7128 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					344D1E912D9E8F19008B7128 = {
+						CreatedOnToolsVersion = 16.3;
+						LastSwiftMigration = 1630;
+					};
+					344D1EA12D9E8F1C008B7128 = {
+						CreatedOnToolsVersion = 16.3;
+						LastSwiftMigration = 1630;
+						TestTargetID = 344D1E912D9E8F19008B7128;
+					};
+					344D1EAB2D9E8F1C008B7128 = {
+						CreatedOnToolsVersion = 16.3;
+						LastSwiftMigration = 1630;
+						TestTargetID = 344D1E912D9E8F19008B7128;
+					};
+				};
+			};
+			buildConfigurationList = 344D1E8D2D9E8F19008B7128 /* Build configuration list for PBXProject "BublexWall" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 344D1E892D9E8F19008B7128;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 344D1E932D9E8F19008B7128 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				344D1E912D9E8F19008B7128 /* BublexWall */,
+				344D1EA12D9E8F1C008B7128 /* BublexWallTests */,
+				344D1EAB2D9E8F1C008B7128 /* BublexWallUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		344D1E902D9E8F19008B7128 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8488B6E54E095FFE0F9CE446 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		344D1EA02D9E8F1C008B7128 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		344D1EAA2D9E8F1C008B7128 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		344D1E8E2D9E8F19008B7128 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B001B0669FECB3F79B3A8FBB /* BublexWallApp.swift in Sources */,
+				B0CFA094785433515B43C95D /* WallModels.swift in Sources */,
+				B0616D307F29B8EFD3D8F9A2 /* PortalClient.swift in Sources */,
+				B08B1E6741066233FC44E10B /* ProfileStore.swift in Sources */,
+				B0DF746191A17391FA1E1382 /* WallManager.swift in Sources */,
+				B05BA02701F8F18BEDCBBDE4 /* BublexTheme.swift in Sources */,
+				B0C227824404518EE6E3B5F8 /* MenuPanelView.swift in Sources */,
+				B0DDE7E266BE295488EDEBA0 /* SettingsView.swift in Sources */,
+				B0FFF57EDAFCFF0FD88C5EE1 /* ScreenshotRenderer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		344D1E9E2D9E8F1C008B7128 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B024BF8E6DB90B8FE1AE734F /* BublexWallApp.swift in Sources */,
+				B0DB0E3AAA4666DDC1501B70 /* WallModels.swift in Sources */,
+				B0A82A0DC5B4961051B9E67C /* PortalClient.swift in Sources */,
+				B0D660257259D5346DCD2BCF /* ProfileStore.swift in Sources */,
+				B0F87C8BB81F1B7CD1764E7F /* WallManager.swift in Sources */,
+				B0E15C6FAF5CCF57C322B90B /* BublexTheme.swift in Sources */,
+				B0492DAA0B74246A881B6304 /* MenuPanelView.swift in Sources */,
+				B08AC95487FC2BC2917809C4 /* SettingsView.swift in Sources */,
+				B0411EA8C0680FFB6E2499E7 /* ScreenshotRenderer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		344D1EA82D9E8F1C008B7128 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B01B960B9E609718468DC2D9 /* BublexWallApp.swift in Sources */,
+				B06F5FCBF8CE58806E78DDA3 /* WallModels.swift in Sources */,
+				B045325A4E4FDD333DF7B685 /* PortalClient.swift in Sources */,
+				B07F4518DB9302093F552FF0 /* ProfileStore.swift in Sources */,
+				B0FFA64E2ED39570BA0E65C8 /* WallManager.swift in Sources */,
+				B09564CC4F47D13FF1514003 /* BublexTheme.swift in Sources */,
+				B0D16CE63549B5700D37ED29 /* MenuPanelView.swift in Sources */,
+				B05409E9E367A735017A8DAD /* SettingsView.swift in Sources */,
+				B0C9C61782BC4FA4F145BD0F /* ScreenshotRenderer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		344D1EA42D9E8F1C008B7128 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 344D1E912D9E8F19008B7128 /* BublexWall */;
+			targetProxy = 344D1EA32D9E8F1C008B7128 /* PBXContainerItemProxy */;
+		};
+		344D1EAE2D9E8F1C008B7128 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 344D1E912D9E8F19008B7128 /* BublexWall */;
+			targetProxy = 344D1EAD2D9E8F1C008B7128 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		344D1EB42D9E8F1C008B7128 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		344D1EB52D9E8F1C008B7128 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		344D1EB72D9E8F1C008B7128 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Resources/BublexWall.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 3;
+				ENABLE_PREVIEWS = YES;
+				EXCLUDED_ARCHS = x86_64;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bublex Wall";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Alexander Seelert. Unofficial firewall sign-in utility.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 3.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "Alexander-Seelert.BublexWall";
+				PRODUCT_NAME = "Bublex Wall";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VALID_ARCHS = arm64;
+			};
+			name = Debug;
+		};
+		344D1EB82D9E8F1C008B7128 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Resources/BublexWall.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 3;
+				ENABLE_PREVIEWS = YES;
+				EXCLUDED_ARCHS = x86_64;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bublex Wall";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Alexander Seelert. Unofficial firewall sign-in utility.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 3.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "Alexander-Seelert.BublexWall";
+				PRODUCT_NAME = "Bublex Wall";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				VALID_ARCHS = arm64;
+			};
+			name = Release;
+		};
+		344D1EBA2D9E8F1C008B7128 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Alexander-Seelert.BublexWallTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bublex Wall.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bublex Wall";
+			};
+			name = Debug;
+		};
+		344D1EBB2D9E8F1C008B7128 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Alexander-Seelert.BublexWallTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bublex Wall.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bublex Wall";
+			};
+			name = Release;
+		};
+		344D1EBD2D9E8F1C008B7128 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Alexander-Seelert.BublexWallUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = BublexWall;
+			};
+			name = Debug;
+		};
+		344D1EBE2D9E8F1C008B7128 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Alexander-Seelert.BublexWallUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = BublexWall;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		344D1E8D2D9E8F19008B7128 /* Build configuration list for PBXProject "BublexWall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				344D1EB42D9E8F1C008B7128 /* Debug */,
+				344D1EB52D9E8F1C008B7128 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		344D1EB62D9E8F1C008B7128 /* Build configuration list for PBXNativeTarget "BublexWall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				344D1EB72D9E8F1C008B7128 /* Debug */,
+				344D1EB82D9E8F1C008B7128 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		344D1EB92D9E8F1C008B7128 /* Build configuration list for PBXNativeTarget "BublexWallTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				344D1EBA2D9E8F1C008B7128 /* Debug */,
+				344D1EBB2D9E8F1C008B7128 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		344D1EBC2D9E8F1C008B7128 /* Build configuration list for PBXNativeTarget "BublexWallUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				344D1EBD2D9E8F1C008B7128 /* Debug */,
+				344D1EBE2D9E8F1C008B7128 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 344D1E8A2D9E8F19008B7128 /* Project object */;
+}

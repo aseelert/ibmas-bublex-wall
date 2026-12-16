@@ -1,0 +1,49 @@
+site_name: Bublex Wall
+site_description: A macOS menu bar app that signs in to firewall web portals and keeps the sign-ins alive.
+site_author: Alexander Seelert
+repo_url: https://github.com/aseelert/ibmas-bublex-wall
+repo_name: aseelert/ibmas-bublex-wall
+edit_uri: ""
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  icon:
+    logo: material/wall
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - content.code.copy
+    - toc.integrate
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Features: features.md
+  - Configuration: configuration.md
+  - Security: security.md
+  - Building from source: building.md
+  - Changelog: changelog.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - toc:
+      permalink: true
