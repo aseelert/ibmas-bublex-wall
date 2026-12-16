@@ -1,14 +1,13 @@
 # Bublex Wall
 
+**Documentation: [aseelert.github.io/ibmas-bublex-wall](https://aseelert.github.io/ibmas-bublex-wall/)** · [Download](https://github.com/aseelert/ibmas-bublex-wall/releases/latest)
+
 A macOS menu bar app that signs in to firewall web portals for you and keeps
 those sign-ins alive. Add one wall or several; each is signed in and checked on
 its own, in parallel.
 
 **Author:** Alexander Seelert · **Version:** 3.0.1 · **Platform:** Apple Silicon
 Macs (arm64 only), macOS 14.0 or later
-
-Full documentation: [docs/index.md](docs/index.md) (MkDocs source, see
-[Building the docs site](#building-the-docs-site)).
 
 > A personal utility. Not an official IBM or Palo Alto Networks product, and not
 > a VPN: it changes no routes and carries no traffic. It only does what you do
