@@ -1,0 +1,34 @@
+# The Bublex Wall factory: issues in, reviewed pull requests out, a person merges.
+# Engine: openfabriq, in the ibmas-openfabriq Docker container on the owner's Mac
+# (aseelert/bublex: docker/factory/compose.yml, docs/factory.md).
+name: Bublex Wall factory
+description: From a labeled issue to a checked, reviewed pull request for ibmas-bublex-wall. One agent builds, a second reviews it before the pull request opens, the owner merges.
+repository: aseelert/ibmas-bublex-wall
+maintainers: [aseelert] # only this account's labels and comments start work
+model: sonnet # default model; the reviewer overrides it with opus
+timezone: Europe/Berlin
+
+setup: scripts/setup-docs.sh
+
+commands: # by name; scripts/... are files of openfabriq/scripts/
+  docs: scripts/docs.sh # mkdocs build --strict, as CI does
+
+# What the engine runs itself before a pull request may leave the machine.
+checks: [docs]
+
+limits:
+  usd_per_run: 10 # an estimate on the Claude subscription (list prices); the plan's quota is the real limit
+  usd_per_day: 60
+  minutes_per_run: 60
+  review_rounds: 3
+
+# The wiki: a map of the code in wiki/, written by an agent of the engine, by pull request. On request
+# (the studio's Wiki page or `openfabriq run wiki`).
+wiki:
+  folder: wiki
+  refresh: manual
+
+# Learning: every Monday at 08:00 the engine studies the runs that failed and proposes the missing rule.
+learning: true
+
+answer_mentions: true # "@openfabriq do X" on the factory's own pull request sends the implementer back
