@@ -4,3 +4,7 @@ site/
 xcuserdata/
 *.xcuserstate
 .venv/
+
+# openfabriq factory: local engine state and the environments its setup creates
+.openfabriq/
+node_modules/
